@@ -1,61 +1,176 @@
-# **GenShell_Application**
+# NeoShell AI Frontend
 
-GenShell is a Python project that utilizes generative AI to generate OS commands and database queries based on the input provided. It generates as well as runs the commands to show the desired output.
+Modern AI-powered command generation interface built with React, Tailwind CSS, and Vite.
 
-## Overview
+NeoShell AI provides a futuristic terminal-inspired UI that allows users to generate operating system commands using natural language prompts.
 
-This project aims to assist users in generating OS commands and database queries for various purposes. It utilizes Gemini API and our algorithm uses its result to generate coherent and relevant commands as well as queries based on the provided input.
+---
+
+## Tech Stack
+
+### Frontend
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
+
+### Backend Integration
+- FastAPI
+- Groq API
+
+---
+
+## Preview
+
+NeoShell AI features:
+
+- Cyberpunk-inspired UI
+- Responsive design
+- Smooth auto-scroll interactions
+- AI command generation
+- FastAPI backend integration
+- Groq LLM integration
+
+---
+
 
 ## Features
 
-- Input-driven Command and Query Generation: Users can input a prompt or context, and the AI generates an OS command or database query relevant to that input.
-- Customization: Users can adjust the parameters of the AI model to fine-tune the generated commands and queries.
-- Multiple Applications: The generated commands and queries can be used for scripting, database management, system administration, and more.
-- Easy-to-Use Interface: Simple command-line interface for generating commands and queries quickly.
+- Generate shell commands using natural language
+- Smooth scrolling to generated output
+- Fully responsive design
+- Neon cyberpunk-inspired interface
+- Real-time backend API integration
+- Clean modern UI/UX
+
+---
+
+## Project Structure
+
+```bash
+src/
+│
+├── assets/
+│   └── images/
+│       ├── glow-line.png
+│       ├── landing-page.png
+│       ├── mobile-view.png
+│       ├── input.png
+│       └── output.png
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+
+```
 
 ## Installation
 
-1. Clone this repository:
+Clone the repository:
 
-    ```
-    git clone https://github.com/VarunProhit/genShell_Application.git
-    ```
+```bash
+git clone https://github.com/your-username/neoshell-ai-frontend.git
+```
 
-2. Install the required dependencies:
+Move into the project directory:
 
-    ```
-    pip install -r requirements.txt
-    ```
+```bash
+cd neoshell-ai-frontend
+```
 
-## Usage
+Install dependencies:
 
-1. Run the command generator script:
+```bash
+npm install
+```
 
-    ```
-    python main.py
-    ```
+Run the development server:
 
-2. Follow the prompts to input your context or prompt.
+```bash
+npm run dev
+```
 
-3. The AI will generate a Linux command or database queries based on your input.
+---
 
-## Examples
+## Backend Connection
 
-- Linux Command:
-  
-  ```
-  Input: "List all files in the current directory"
-  Output: "ls -l"
-  ```
+The frontend communicates with the FastAPI backend running on:
 
-- Database Query:
+```txt
+http://127.0.0.1:8001
+```
 
-  ```
-  Input: "Retrieve all employees from the 'HR' department in MySQL" 
-  Output: "SELECT * FROM employees WHERE department = 'HR';"
-  ```
+Make sure the backend server is running before generating commands.
+
+---
+
+## Example Prompt
+
+### Input
+
+```txt
+Show current logged in user
+```
+
+### Generated Output
+
+```powershell
+whoami
+```
+
+---
+
+## Screenshots
+
+### Landing Page
+
+![Landing Page](./src/assets/images/landing-page.png)
+
+---
+
+### Input Prompt
+
+![Input Prompt](./src/assets/images/input.png)
+
+---
+
+### Generated Output
+
+![Generated Output](./src/assets/images/output.png)
+
+---
+
+### Mobile Responsive View
+
+![Mobile View](./src/assets/images/mobile-view.png)
+
+---
+
+## Responsive Design
+
+NeoShell AI is optimized for:
+
+- Desktop
+- Tablet
+- Mobile devices
+
+Using Tailwind responsive breakpoints:
+
+```txt
+sm:
+md:
+lg:
+xl:
+```
+
+---
+
+## Author
+
+Tichita Dhiman
+
+---
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
+This project is licensed under the MIT License.
